@@ -199,3 +199,167 @@ if __name__ == "__main__":
 ```
 
 Метод `process_all()` рекурсивно обходит входную директорию, обрабатывая каждый `.iq` файл. Результаты сохраняются в заранее подготовленную папку `SAVE_PATH`, структура которой повторяет исходную с добавлением тега шума.
+
+
+<table>
+  <!-- Drone 1 -->
+  <tr>
+    <th colspan="4" style="text-align: center; font-size: 18px;">DJI MAVIC3 PRO</th>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_original" src="https://github.com/user-attachments/assets/ef7febf3-7ce8-4d45-a1ba-20e7c97292ee" /><br />
+      <i>Original</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgn_20" src="https://github.com/user-attachments/assets/b0848a72-0172-43ec-bcb7-3b56828cc634" /><br />
+      <i>AWGN +20 dB</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgn_5" src="https://github.com/user-attachments/assets/f48a2ff8-54da-462f-8a0d-78fe56aff285" /><br />
+      <i>AWGN +5 dB</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgn_-10" src="https://github.com/user-attachments/assets/672f4d1b-4604-4a6c-9169-0bbcc9db609a" /><br />
+      <i>AWGN -10 dB</i>
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgn_-15" src="https://github.com/user-attachments/assets/af4bd0c5-1f84-464c-96fd-3cab6c5e596c" /><br />
+      <i>AWGN -15 dB</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgn_-20" src="https://github.com/user-attachments/assets/42ecf012-ade8-4ae8-a914-7237df0dcf95" /><br />
+      <i>AWGN -20 dB</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgnlocal_-10_128" src="https://github.com/user-attachments/assets/a2e09532-d383-4e00-81a2-1bc8fd82db36" /><br />
+      <i>AWGN Local -10 dB (win=128)</i>
+    </td>
+    <td style="text-align: center;">
+      <img width="384" alt="dji_mavi3_pro_awgnlocal_-15_1024" src="https://github.com/user-attachments/assets/14e7bb1f-b222-432b-a177-de6f8f1eb49d" /><br />
+      <i>AWGN Local -15 dB (win=1024)</i>
+    </td>
+  </tr>
+  <!-- Drone 2 -->
+  <tr>
+    <th colspan="4" style="text-align: center; font-size: 18px;">DJI AVATA2</th>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="dji_original" src="PLACEHOLDER/dji_original.png" /><br />
+      <i>Original</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgn_20" src="PLACEHOLDER/dji_awgn_20.png" /><br />
+      <i>AWGN +20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgn_5" src="PLACEHOLDER/dji_awgn_5.png" /><br />
+      <i>AWGN +5 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgn_-10" src="PLACEHOLDER/dji_awgn_-10.png" /><br />
+      <i>AWGN -10 dB</i>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="dji_awgn_-15" src="PLACEHOLDER/dji_awgn_-15.png" /><br />
+      <i>AWGN -15 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgn_-20" src="PLACEHOLDER/dji_awgn_-20.png" /><br />
+      <i>AWGN -20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgnlocal_-10_128" src="PLACEHOLDER/dji_awgnlocal_-10_128.png" /><br />
+      <i>AWGN Local -10 dB (win=128)</i>
+    </td>
+    <td>
+      <img width="384" alt="dji_awgnlocal_-15_1024" src="PLACEHOLDER/dji_awgnlocal_-15_1024.png" /><br />
+      <i>AWGN Local -15 dB (win=1024)</i>
+    </td>
+  </tr>
+  <!-- Drone 3 -->
+  <tr>
+    <th colspan="4" style="text-align: center; font-size: 18px;">DAUTEL EVO NANO</th>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="frsky_original" src="PLACEHOLDER/frsky_original.png" /><br />
+      <i>Original</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgn_20" src="PLACEHOLDER/frsky_awgn_20.png" /><br />
+      <i>AWGN +20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgn_5" src="PLACEHOLDER/frsky_awgn_5.png" /><br />
+      <i>AWGN +5 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgn_-10" src="PLACEHOLDER/frsky_awgn_-10.png" /><br />
+      <i>AWGN -10 dB</i>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="frsky_awgn_-15" src="PLACEHOLDER/frsky_awgn_-15.png" /><br />
+      <i>AWGN -15 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgn_-20" src="PLACEHOLDER/frsky_awgn_-20.png" /><br />
+      <i>AWGN -20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgnlocal_-10_128" src="PLACEHOLDER/frsky_awgnlocal_-10_128.png" /><br />
+      <i>AWGN Local -10 dB (win=128)</i>
+    </td>
+    <td>
+      <img width="384" alt="frsky_awgnlocal_-15_1024" src="PLACEHOLDER/frsky_awgnlocal_-15_1024.png" /><br />
+      <i>AWGN Local -15 dB (win=1024)</i>
+    </td>
+  </tr>
+  <!-- Drone 4 -->
+  <tr>
+    <th colspan="4" style="text-align: center; font-size: 18px;">Radiomaster TX16S</th>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="tx16s_original" src="PLACEHOLDER/tx16s_original.png" /><br />
+      <i>Original</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgn_20" src="PLACEHOLDER/tx16s_awgn_20.png" /><br />
+      <i>AWGN +20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgn_5" src="PLACEHOLDER/tx16s_awgn_5.png" /><br />
+      <i>AWGN +5 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgn_-10" src="PLACEHOLDER/tx16s_awgn_-10.png" /><br />
+      <i>AWGN -10 dB</i>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img width="384" alt="tx16s_awgn_-15" src="PLACEHOLDER/tx16s_awgn_-15.png" /><br />
+      <i>AWGN -15 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgn_-20" src="PLACEHOLDER/tx16s_awgn_-20.png" /><br />
+      <i>AWGN -20 dB</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgnlocal_-10_128" src="PLACEHOLDER/tx16s_awgnlocal_-10_128.png" /><br />
+      <i>AWGN Local -10 dB (win=128)</i>
+    </td>
+    <td>
+      <img width="384" alt="tx16s_awgnlocal_-15_1024" src="PLACEHOLDER/tx16s_awgnlocal_-15_1024.png" /><br />
+      <i>AWGN Local -15 dB (win=1024)</i>
+    </td>
+  </tr>
+</table>
