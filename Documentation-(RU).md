@@ -200,11 +200,12 @@ if __name__ == "__main__":
 
 Метод `process_all()` рекурсивно обходит входную директорию, обрабатывая каждый `.iq` файл. Результаты сохраняются в заранее подготовленную папку `SAVE_PATH`, структура которой повторяет исходную с добавлением тега шума.
 
+Для наглядности ниже представлены спектрограммы сигналов до и после добавления различных шумов.
 
 <table>
   <!-- Drone 1 -->
   <tr>
-    <th colspan="4" style="text-align: center; font-size: 18px;">DJI MAVIC3 PRO</th>
+    <th colspan="4" style="text-align: center; font-size: 18px;">DJI MAVIC3 PRO (VTSBW=10)</th>
   </tr>
   <tr>
     <td style="text-align: center;">
@@ -244,41 +245,41 @@ if __name__ == "__main__":
   </tr>
   <!-- Drone 2 -->
   <tr>
-    <th colspan="4" style="text-align: center; font-size: 18px;">DJI AVATA2</th>
+    <th colspan="4" style="text-align: center; font-size: 18px;">DJI AVATA2 (VTSBW=60)</th>
   </tr>
   <tr>
     <td>
-      <img width="384" alt="dji_original" src="PLACEHOLDER/dji_original.png" /><br />
+      <img width="384" alt="dji_avata2_original" src="https://github.com/user-attachments/assets/f7db722e-4587-4d63-85b4-5546cbd8724d" /><br />
       <i>Original</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgn_20" src="PLACEHOLDER/dji_awgn_20.png" /><br />
+      <img width="384" alt="dji_avata2_awgn_20" src="https://github.com/user-attachments/assets/db9206cb-f2bb-4d37-b1cb-fb8eaf6760ea" /><br />
       <i>AWGN +20 dB</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgn_5" src="PLACEHOLDER/dji_awgn_5.png" /><br />
+      <img width="384" alt="dji_avata2_awgn_5" src="https://github.com/user-attachments/assets/a6b1d0c3-9653-470b-a087-35de87232c2e" /><br />
       <i>AWGN +5 dB</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgn_-10" src="PLACEHOLDER/dji_awgn_-10.png" /><br />
+      <img width="384" alt="dji_avata2_awgn_-10" src="https://github.com/user-attachments/assets/a949e208-6d17-4302-9eff-9876613d0868" /><br />
       <i>AWGN -10 dB</i>
     </td>
   </tr>
   <tr>
     <td>
-      <img width="384" alt="dji_awgn_-15" src="PLACEHOLDER/dji_awgn_-15.png" /><br />
+      <img width="384" alt="dji_avata2_awgn_-15" src="https://github.com/user-attachments/assets/abde1f14-51ba-43a7-b32f-6b601e877da3" /><br />
       <i>AWGN -15 dB</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgn_-20" src="PLACEHOLDER/dji_awgn_-20.png" /><br />
+      <img width="384" alt="dji_avata2_awgn_-20" src="https://github.com/user-attachments/assets/10fd6a78-a562-4ac3-8620-7a8b164ffe5f" /><br />
       <i>AWGN -20 dB</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgnlocal_-10_128" src="PLACEHOLDER/dji_awgnlocal_-10_128.png" /><br />
+      <img width="384" alt="dji_avata2_awgnlocal_-10_128" src="https://github.com/user-attachments/assets/4ffdd411-285c-4535-b0ba-7b9dc9406c97" /><br />
       <i>AWGN Local -10 dB (win=128)</i>
     </td>
     <td>
-      <img width="384" alt="dji_awgnlocal_-15_1024" src="PLACEHOLDER/dji_awgnlocal_-15_1024.png" /><br />
+      <img width="384" alt="dji_avata2_awgnlocal_-15_1024" src="https://github.com/user-attachments/assets/470ac0ba-e9e6-42cf-afa0-2174996fe63e" /><br />
       <i>AWGN Local -15 dB (win=1024)</i>
     </td>
   </tr>
@@ -288,78 +289,82 @@ if __name__ == "__main__":
   </tr>
   <tr>
     <td>
-      <img width="384" alt="frsky_original" src="PLACEHOLDER/frsky_original.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_original" src="https://github.com/user-attachments/assets/5a5df8b8-768a-484d-b637-3e1f7f26c18d" /><br />
       <i>Original</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgn_20" src="PLACEHOLDER/frsky_awgn_20.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgn_20" src="https://github.com/user-attachments/assets/d227491f-ac43-45e1-8afa-5f0539f9079a" /><br />
       <i>AWGN +20 dB</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgn_5" src="PLACEHOLDER/frsky_awgn_5.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgn_5" src="https://github.com/user-attachments/assets/574fe88c-da18-4847-8c9a-437c331b617b" /><br />
       <i>AWGN +5 dB</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgn_-10" src="PLACEHOLDER/frsky_awgn_-10.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgn_-10" src="https://github.com/user-attachments/assets/601527a8-8dcb-4c3d-86a7-ae1045b72c24" /><br />
       <i>AWGN -10 dB</i>
     </td>
   </tr>
   <tr>
     <td>
-      <img width="384" alt="frsky_awgn_-15" src="PLACEHOLDER/frsky_awgn_-15.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgn_-15" src="https://github.com/user-attachments/assets/5ddeca79-4ccd-493d-91ca-eabc1cb374db" /><br />
       <i>AWGN -15 dB</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgn_-20" src="PLACEHOLDER/frsky_awgn_-20.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgn_-20" src="https://github.com/user-attachments/assets/3b1e247d-c707-44e8-8efc-e087f4f24fa2" /><br />
       <i>AWGN -20 dB</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgnlocal_-10_128" src="PLACEHOLDER/frsky_awgnlocal_-10_128.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgnlocal_-10_128" src="https://github.com/user-attachments/assets/b1f3e6c0-a1da-4fba-98f9-1de844a87732" /><br />
       <i>AWGN Local -10 dB (win=128)</i>
     </td>
     <td>
-      <img width="384" alt="frsky_awgnlocal_-15_1024" src="PLACEHOLDER/frsky_awgnlocal_-15_1024.png" /><br />
+      <img width="384" alt="dauntel_eve_nano_awgnlocal_-15_1024" src="https://github.com/user-attachments/assets/d3578557-e621-46f1-be9f-c3c70bf8faee" /><br />
       <i>AWGN Local -15 dB (win=1024)</i>
     </td>
   </tr>
   <!-- Drone 4 -->
   <tr>
-    <th colspan="4" style="text-align: center; font-size: 18px;">Radiomaster TX16S</th>
+    <th colspan="4" style="text-align: center; font-size: 18px;">FLYSKY EL 18</th>
   </tr>
   <tr>
     <td>
-      <img width="384" alt="tx16s_original" src="PLACEHOLDER/tx16s_original.png" /><br />
+      <img width="384" alt="flysky_el_18_original" src="https://github.com/user-attachments/assets/c6c6a614-1259-49b6-8e90-bda633760b23" /><br />
       <i>Original</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgn_20" src="PLACEHOLDER/tx16s_awgn_20.png" /><br />
+      <img width="384" alt="flysky_el_18_awgn_20" src="https://github.com/user-attachments/assets/93066dc2-b5bd-4fa4-9acb-e3440ad87c7d" /><br />
       <i>AWGN +20 dB</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgn_5" src="PLACEHOLDER/tx16s_awgn_5.png" /><br />
+      <img width="384" alt="flysky_el_18_awgn_5" src="https://github.com/user-attachments/assets/d4f927e4-9191-43d7-8cc8-893765da24a1" /><br />
       <i>AWGN +5 dB</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgn_-10" src="PLACEHOLDER/tx16s_awgn_-10.png" /><br />
+      <img width="384" alt="flysky_el_18_awgn_-10" src="https://github.com/user-attachments/assets/c589d4fe-77e9-4329-8963-e122074e047d" /><br />
       <i>AWGN -10 dB</i>
     </td>
   </tr>
   <tr>
     <td>
-      <img width="384" alt="tx16s_awgn_-15" src="PLACEHOLDER/tx16s_awgn_-15.png" /><br />
+      <img width="384" alt="flysky_el_18_awgn_-15" src="https://github.com/user-attachments/assets/e09a0447-305f-439e-8025-57ca4bfd33ad" /><br />
       <i>AWGN -15 dB</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgn_-20" src="PLACEHOLDER/tx16s_awgn_-20.png" /><br />
+      <img width="384" alt="flysky_el_18_awgn_-20" src="https://github.com/user-attachments/assets/a94662b9-7dd3-4c5c-bc97-db2982635c55" /><br />
       <i>AWGN -20 dB</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgnlocal_-10_128" src="PLACEHOLDER/tx16s_awgnlocal_-10_128.png" /><br />
+      <img width="384" alt="flysky_el_18_awgnlocal_-10_128" src="https://github.com/user-attachments/assets/642e2383-9eae-48d0-b969-e776888229e6" /><br />
       <i>AWGN Local -10 dB (win=128)</i>
     </td>
     <td>
-      <img width="384" alt="tx16s_awgnlocal_-15_1024" src="PLACEHOLDER/tx16s_awgnlocal_-15_1024.png" /><br />
+      <img width="384" alt="flysky_el_18_awgnlocal_-15_1024" src="https://github.com/user-attachments/assets/b3adbfec-a0bf-4852-b707-40e169f759e5" /><br />
       <i>AWGN Local -15 dB (win=1024)</i>
     </td>
   </tr>
 </table>
+
+Как видно из приведённых примеров, различные типы шумов по-разному воздействуют на сигналы от разных моделей дронов. При высоком уровне искажений спектрограммы теряют ключевые особенности: у одних устройств исчезает структура сигнала видеопередачи, у других — становится неразличимым управляющий сигнал с частотной перестройкой (frequency-hopping). Это создаёт возможности для гибкого увеличения сложности датасета, но требует осторожности: чрезмерный шум может сделать часть спектрограмм непригодными для обучения, поскольку модель не сможет извлечь из них информативные признаки.
+
+
