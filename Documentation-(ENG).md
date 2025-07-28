@@ -1,4 +1,5 @@
-📘 Introduction: This project is dedicated to the task of classifying unmanned aerial vehicles (drones) based on their radio-frequency signals. We create a synthetic dataset with various types of noise and SNR levels, convert the signals into spectrograms, and train a machine learning model capable of distinguishing drones even in the presence of strong interference. The project consists of two main parts: 
+# 📘 Introduction
+This project is dedicated to the task of classifying unmanned aerial vehicles (drones) based on their radio-frequency signals. We create a synthetic dataset with various types of noise and SNR levels, convert the signals into spectrograms, and train a machine learning model capable of distinguishing drones even in the presence of strong interference. The project consists of two main parts: 
 1. **Generation of distorted signals and spectrograms**: We synthesize multiple noise variants, add them to the original signals, and save the results as spectrograms. 
 2. **Data processing and classifier training**: We prepare datasets, apply transformations, train the model, validate and test it under different noise levels. 
 
